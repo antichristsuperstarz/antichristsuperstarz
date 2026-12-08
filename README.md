@@ -42,7 +42,7 @@
 
 <p align=“center”
  
-I’d kindly ask to avoid hiding me in ponytown in case I might cover you, let’s just DNI or tell me so I can block chats to be sure I don’t forget you don’t want me to be near! no offense taken.
+I’d kindly ask to avoid hiding me in ponytown in case I might cover you or other way around, let’s just DNI.
 
 
   <details>
